@@ -1,5 +1,6 @@
 import "./globals.css";
 import { siteData } from "../lib/siteData";
+import Chatbot from "../components/Chatbot";
 
 export const metadata = {
   title: siteData.meta.title,
@@ -86,6 +87,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="min-h-screen bg-white text-corp-900 antialiased selection:bg-brand-navy selection:text-white">
         {children}
+        <Chatbot />
       </body>
     </html>
   );
