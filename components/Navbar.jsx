@@ -16,7 +16,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Brand Logo & Name */}
           <a
-            href="#home"
+            href="/#home"
             className="flex items-center gap-3 focus:outline-none"
             aria-label="InfoTak Solutions Home"
           >
@@ -47,7 +47,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="#contact"
+              href="/#contact"
               className="inline-flex items-center justify-center bg-brand-navy hover:bg-corp-800 text-white text-sm font-medium px-5 py-2.5 rounded transition-colors shadow-sm"
             >
               {siteData.nav.ctaButton}
@@ -92,7 +92,7 @@ export default function Navbar() {
           ))}
           <div className="pt-2">
             <a
-              href="#contact"
+              href="/#contact"
               onClick={closeMenu}
               className="block w-full text-center bg-brand-navy hover:bg-corp-800 text-white font-medium px-4 py-2.5 rounded transition-colors"
             >
