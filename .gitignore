@@ -1,0 +1,58 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# scratch/analysis files
+live_site.html
+body.html
+about_raw.html
+services_raw.html
+contact_raw.html
+footer_raw.html
+header_raw.html
+home_raw.html
+extracted_text.txt
+analyze.js
+check_logo.js
+dump_*.js
+parse_*.js
+setup_public.js
+verify_*.js
+temp_data.js
+inspect_sections.js
+apple-touch-icon.png
+favicon.ico
+founder.jpg
+logo.png
+manifest.json
+
